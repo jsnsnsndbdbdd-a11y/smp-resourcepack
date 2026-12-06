@@ -4,20 +4,21 @@ Combined Minecraft resource pack for the AuthGuard SMP:
 
 - **Programmer Art Fix 6.2** — blocks, items, entities
 - **Dramatic Skys Demo 1.5.3.36.6** by thebaum64 — sky, sun, moon, clouds
+- Custom pack icon — minion / cherry blossom artwork
 
 Dramatic Skys takes priority for sky textures; Programmer Art Fix for everything else.
 
 ## Download
 
-https://github.com/jsnsnsndbdbdd-a11y/smp-resourcepack/releases/download/v1.0.1/SMP-ResourcePack.zip
+https://github.com/jsnsnsndbdbdd-a11y/smp-resourcepack/releases/download/v1.0.2/SMP-ResourcePack.zip
 
-SHA-1: `64f7e5e58d863b67567579c4bd034012118149c5`
+SHA-1: `128a32a68516dc0cd7941cfec38025776cf61ad3`
 
 ## Server setup
 
 ```properties
-resource-pack=https://github.com/jsnsnsndbdbdd-a11y/smp-resourcepack/releases/download/v1.0.1/SMP-ResourcePack.zip
-resource-pack-sha1=64f7e5e58d863b67567579c4bd034012118149c5
+resource-pack=https://github.com/jsnsnsndbdbdd-a11y/smp-resourcepack/releases/download/v1.0.2/SMP-ResourcePack.zip
+resource-pack-sha1=128a32a68516dc0cd7941cfec38025776cf61ad3
 require-resource-pack=true
 ```
 
